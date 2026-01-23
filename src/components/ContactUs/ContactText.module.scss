@@ -1,0 +1,23 @@
+.nav {
+  display: flex;
+  gap: 2rem;
+  background: darkblue;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+.link {
+  color: white;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.2s color 0.2s;
+}
+
+// &.link:hover {
+//   background: white;
+//   color: darkblue;
+//   font-weight: 600;
+// }
