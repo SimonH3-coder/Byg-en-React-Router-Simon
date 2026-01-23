@@ -6,6 +6,7 @@ import { About } from "./pages/About";
 import { ContactsUs } from "./pages/ContactsUs";
 import { Navagation } from "./components/Navagation/Navagation";
 import { NotFound } from "./pages/NotFound";
+import { ContactText } from "./components/ContactUs/ContactText";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
+      <ContactText />
     </>
   );
 }
