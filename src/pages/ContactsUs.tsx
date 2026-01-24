@@ -1,4 +1,4 @@
-import style from "components/Navagation/pages.module.scss";
+import style from "../components/Navagation/pages.module.scss";
 
 export function ContactsUs() {
   return (
